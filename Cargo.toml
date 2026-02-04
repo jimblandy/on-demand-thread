@@ -1,5 +1,5 @@
 [package]
-name = "lazy-idle-thread"
+name = "on-demand-thread"
 version = "0.1.0"
 edition = "2024"
 
